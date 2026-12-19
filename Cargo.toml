@@ -31,9 +31,11 @@ windows-sys = {version = "=0.61.2", features = [
     "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging", "Win32_UI_Shell",
     "Win32_UI_HiDpi", "Win32_Graphics_Gdi", "Win32_System_Power", "Win32_System_SystemInformation"
 ]}
-serde_json = "=1.0.150"
 sha2 = "=0.10.9"
 
+[dev-dependencies]
+serde_json = "=1.0.157"
+
 [build-dependencies]
-serde_json = "=1.0.150"
+serde_json = "=1.0.157"
 embed-resource = "=3.0.9"
