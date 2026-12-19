@@ -1,18 +1,14 @@
-# Third-Party Licenses
+# Third-party notices
 
-Cotabby is licensed under the GNU Affero General Public License v3.0 (see
-[`LICENSE`](LICENSE)). It bundles third-party software and data that keep their own
-licenses; the notices that ask to be reproduced are included below.
+Cotabby Rust is an independent AGPL v3 modification of [Cotabby for Windows](https://github.com/Msde-7/cotabby-windows/tree/ddce8239d564f312fb198f9f90bcd0116ee617f9), itself based on [Cotabby for macOS](https://github.com/FuJacob/cotabby). The original contributors retain their rights. See [LICENSE](LICENSE). The Rust rewrite, portable Windows packaging and English word variants were prepared on 2026-12-19.
 
-The NuGet packages this port links against (LLamaSharp and its llama.cpp backends,
-H.NotifyIcon, Microsoft.Extensions) are credited in the README and in Settings, About.
-The gemoji license is bundled next to the emoji data in `src/Cotabby.Core/Resources/Emoji/`.
+- The tray icon and emoji search data come from the upstream Windows project. We converted popularity and synonym lists into text tables. The gemoji data carries [GitHub's MIT notice](assets/Gemoji-MIT.txt).
+- [Rust dependency notices](assets/Rust-notices.txt) cover the locked Windows x64 dependency graph including build tools.
+- The public candidate excludes model weights, inference DLLs and third-party speech runtimes. Their licenses and notices need separate review before any redistribution.
 
 ## SymSpell
 
-The inline autocorrect feature uses a C# port of SymSpell (Wolf Garbe's
-Symmetric Delete spelling-correction algorithm). The port lives in
-`src/Cotabby.Core/Spelling/SymSpell.cs`. SymSpell is distributed under the MIT License:
+The English dictionary comes from the upstream SymSpell assets. The Rust build filters to lowercase ASCII entries, adds selected US spelling variants and indexes log frequencies.
 
 ```
 MIT License
@@ -42,7 +38,7 @@ Upstream: https://github.com/wolfgarbe/SymSpell
 
 ## Frequency dictionaries
 
-`src/Cotabby.Core/Resources/Spelling/frequency_dictionary_en_82_765.txt` is the English frequency
+`assets/frequency_dictionary_en_82_765.txt` is the English frequency
 dictionary that ships with SymSpell. Per SymSpell, it is derived from two sources.
 
 ### Google Books Ngram data (CC BY 3.0)
@@ -77,24 +73,3 @@ full SCOWL copyright file.
 
 - Project: http://wordlist.aspell.net/
 - Full copyright: https://github.com/en-wl/wordlist/blob/v2/Copyright
-
-### Multilingual dictionaries
-
-Cotabby also bundles the German, Spanish, French, Hebrew, Italian, and Russian
-frequency dictionaries published in SymSpell's `SymSpell.FrequencyDictionary`
-folder at commit `b8b2905bde` (March 13, 2020). SymSpell generated these by
-intersecting Google Books Ngram frequencies with Hunspell word lists.
-
-The exact source notices, applicable full license texts, upstream commits, and
-file checksums are bundled with the app under:
-
-`src/Cotabby.Core/Resources/Spelling/NOTICE.md`
-
-The corresponding source word-list notices were captured from
-`wooorm/dictionaries` commit
-`5ede45bb705d3f9f525ea779f7b487f9fc062013`, the latest revision before
-SymSpell published the derived multilingual files.
-
-Chinese is intentionally not bundled: SymSpell's generation notes do not identify
-the source word list and license for that file, and Cotabby's current typo gate does
-not yet provide reliable word segmentation for languages without whitespace.

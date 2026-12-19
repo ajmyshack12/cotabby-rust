@@ -1,0 +1,40 @@
+Could you close the win
+We are running a little lat
+Can I get a glass of wat
+Our train leaves from the next plat
+I need to pick up a loaf of bre
+Would you like a cup of cof
+I think the movie starts at sev
+Did you remember to lock the front doo
+I will call you when I arr
+Let's take a walk around the neigh
+The forecast says it might rain this afte
+We should make a grocery lis
+I'm looking for a place to park the car near the libr
+Is there enough room at the table for another cha
+Save the changes before you close the edi
+The unit tests are passing on my local bran
+Run the command from the root direc
+We should add an index to the database tab
+The client needs to handle a failed requ
+The function should return an empty arr
+I want to compare the results before and after the migra
+The build failed because it could not find a required depe
+The compiler reports an unused vari
+The log shows a timeout while waiting for the serv
+You can change the default font in the sett
+The display flickers when I plug in a second moni
+The garden needs water. Could you use the hose to water the pla
+We should leave early. There is usually a lot of traffic on the high
+The restaurant only takes cash. We can stop at the bank on the way to din
+The music is a little too loud. Can you turn down the vol
+The workshop is on the second floor. Take the stairs or use the elev
+The hotel has a small gym and an indoor swimming poo
+I read the first two chapters last night. I want to know how the story end
+My bike has a flat tire. I need to get a new inner tub
+The volunteer team has finished marking the trail through the woods. We still need to replace two signs near the creek and repair the wooden walkway. Until the work is complete, please use the other entrance to the par
+We tried a few different ways of arranging the tables. The room felt too crowded with everyone facing the stage. For the next event, we might split the audience into smaller gro
+The new release works well on a clean installation. The problem appears after an upgrade from the previous version. We should add a regression test to make sure the installer preserves the existing pref
+I ran the same workload on both machines and saved the output. One machine spent most of its time waiting for the disk. The other finished quickly but used nearly twice as much processor time. We need a better way to measure resource usag
+The first batch of seedlings did well in the greenhouse. Once the weather is warmer we can move them outside. Before we do that, we need to prepare the soil and make sure the beds get enough sunl
+I have been thinking about the trip we planned last spring. If we take the early train on Friday, we can spend a few hours in the city before we check in. We should book the tickets soon so we can sit tog
