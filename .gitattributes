@@ -1,4 +1,5 @@
 * text=auto eol=lf
+*.rs linguist-language=Rust
 *.ico binary
 *.png binary
 *.bundle binary
