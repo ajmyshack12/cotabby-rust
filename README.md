@@ -16,7 +16,16 @@ The optional [Qwen pack](docs/Qwen.md) can use nearby text to rank words. It nee
 
 ## Build on Windows
 
-Install Git, Rust 1.96 or later with the x64 MSVC toolchain, Microsoft C++ Build Tools and the Windows SDK. Use PowerShell 7.2 or later in the project root. Cargo needs access to the locked dependencies on the first build.
+Install Git, Rust 1.96 or later with the x64 MSVC toolchain, Microsoft C++ Build Tools and the Windows SDK. Use PowerShell 7.2 or later.
+
+The default branch, [`rust`](https://github.com/ajmyshack12/cotabby-rust/tree/rust), contains the Rust app. [`main`](https://github.com/ajmyshack12/cotabby-rust/tree/main) preserves the original C# project. Use these commands for a fresh checkout.
+
+```powershell
+git clone --branch rust https://github.com/ajmyshack12/cotabby-rust.git
+Set-Location cotabby-rust
+```
+
+Run the following commands from the project root. Cargo needs access to the locked dependencies on the first build.
 
 ```powershell
 cargo test --release --locked
